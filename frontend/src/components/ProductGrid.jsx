@@ -21,7 +21,7 @@ const ProductCard = ({ product }) => {
   };
 
   return (
-    <div className="bg-gray-900 rounded-lg overflow-hidden group hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+    <div className="bg-gray-900 rounded-lg overflow-hidden group hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 product-card">
       <div className="relative overflow-hidden">
         <img
           src={product.image}
