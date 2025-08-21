@@ -43,7 +43,7 @@ const HeroSlider = () => {
             <div className="h-px bg-gradient-to-r from-transparent via-yellow-500 to-transparent w-32"></div>
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-serif mb-6 leading-tight">
+          <h1 className="text-5xl md:text-7xl font-serif mb-6 leading-tight hero-title">
             {currentHero.title}
           </h1>
 
